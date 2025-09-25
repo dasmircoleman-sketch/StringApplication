@@ -1,10 +1,6 @@
 package com.pluralsight;
 
 public class Receipt {
-    public static void main(String[] args) {
-        package com.pluralsight;
-
-        public class Receipt {
 
             public static void main(String[] args) {
 
@@ -15,12 +11,9 @@ public class Receipt {
                 //create a quantity variable
                 int quantity = 3;
 
-                //print out a sentance describing what we bought, how many, and the price
+                //print out a sentence describing what we bought, how many, and the price
                 System.out.println("You bought " + quantity + " " + itemName +  " for $" + itemPrice * quantity);
 
 
             }
-
-        }
-    }
 }

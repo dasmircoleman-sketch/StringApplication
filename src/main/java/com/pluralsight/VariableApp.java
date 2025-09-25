@@ -10,23 +10,19 @@ public class VariableApp {
 
         //variable for my favorite color and print it out
         String favColor = "red";
-        system.out.println(favColor + "This is the value for my favColor variable");
+        System.out.println(favColor + "This is the value for my favColor variable");
 
         //variable for the year we started this class
-        int yearStarted = 2025
+        int yearStarted = 2025;
         System.out.println(yearStarted + "This is the value for my yearStarted variable");
 
         //declare variable to store my middle initial
         char middleInitial = 's';
-        system.out.println( middleInitial + "This is the value for my middleInitial variable");
+        System.out.println( middleInitial + "This is the value for my middleInitial variable");
 
         //variable for whether we have pets
-        boolean hasPets = false
-        System.out.println( HasPets " This is the value for my haspets variable");
-
-        //variable for whether we have pets
-        boolean hasPets = true;
-        System.out.println( hasPets + " This is the value for my hasPets variable" );
+        boolean hasPets = false;
+        System.out.println( hasPets + " This is the value for my haspets variable");
 
         //declare a variable with a nice message
         String niceMessage = "This is my nice message";
@@ -52,7 +48,4 @@ public class VariableApp {
 
     }
 
-}
-
-    }
 }
